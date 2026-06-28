@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>ExDiamond — Ювелирный бренд | Язык Эстетики</title>
+  <meta name="description" content="Откройте для себя коллекцию изысканных ювелирных изделий ExDiamond. Кольца, серьги, колье из белого золота и бриллиантов. Порадуйте свою любимую женщину.">
+  <meta name="keywords" content="ювелирные изделия, ExDiamond, кольца, серьги, колье, бриллианты, подарки для женщин, Москва">
+  
+  <!-- OG Meta Tags -->
+  <meta property="og:title" content="ExDiamond — Ювелирный бренд">
+  <meta property="og:description" content="Откройте для себя коллекцию изысканных ювелирных изделий ExDiamond. Кольца, серьги, колье.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- JavaScript Application Logic -->
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="header" id="main-header">
+    <div class="container nav-container">
+      
+      <!-- Hamburger Menu Toggle (Mobile Only) -->
+      <div class="menu-toggle-container">
+        <button class="menu-toggle" id="menu-toggle-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Left Navigation Menu (Desktop Only) -->
+      <ul class="nav-menu left desktop-only">
+        <li><a href="#" class="nav-link">Главное</a></li>
+        <li><a href="#products" class="nav-link">Продукты</a></li>
+        <li><a href="#about" class="nav-link">О нас</a></li>
+        <li><a href="#blog" class="nav-link">Блог</a></li>
+      </ul>
+
+      <!-- Logo Block (Centered) -->
+      <a href="#" class="logo-block" aria-label="На главную ExDiamond">
+        <!-- SVG Diamond Logo -->
+        <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Three Dots Above -->
+          <circle cx="50" cy="12" r="3" fill="#2b2520"/>
+          <circle cx="42" cy="16" r="2.5" fill="#2b2520"/>
+          <circle cx="58" cy="16" r="2.5" fill="#2b2520"/>
+          <!-- Diamond Facet Outlines -->
+          <path d="M50 82L20 44H80L50 82Z" stroke="#2b2520" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M20 44L35 24H65L80 44" stroke="#2b2520" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M35 24L50 44L65 24" stroke="#2b2520" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M20 44L50 44L80 44" stroke="#2b2520" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M35 24L20 44M65 24L80 44" stroke="#2b2520" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M35 44L50 82L65 44" stroke="#2b2520" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">ExDiamond</span>
+      </a>
+
+      <!-- Right Navigation Menu & Actions Wrapper -->
+      <div class="nav-right-wrapper">
+        <ul class="nav-menu right desktop-only">
+          <li><a href="#blog" class="nav-link">Блог</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+        
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <button class="action-btn" id="profile-btn" aria-label="Личный кабинет">
+            <!-- User Icon SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </button>
+          <button class="action-btn" id="messages-btn" aria-label="Сообщения и рассылка">
+            <!-- Envelope Icon SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="mobile-nav-drawer" aria-label="Мобильное меню">
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="mobile-nav-link">Главное</a></li>
+        <li><a href="#products" class="mobile-nav-link">Продукты</a></li>
+        <li><a href="#about" class="mobile-nav-link">О нас</a></li>
+        <li><a href="#blog" class="mobile-nav-link">Блог</a></li>
+        <li><a href="#contacts" class="mobile-nav-link">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-heading">
+            <span>Язык</span>
+            <span>Эстетики</span>
+          </h1>
+          <a href="#products" class="hero-btn" id="hero-cta-btn">Начать Покупку</a>
+        </div>
+        <!-- Hero Image -->
+        <div class="hero-image-wrapper">
+          <div class="hero-image-container">
+            <img src="images/hero_woman.png" alt="Модель в изящных украшениях от ExDiamond" class="hero-image" loading="eager" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PRODUCTS GALLERY SECTION
+         ========================================================================== -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <h2 style="display: none;">Наши украшения</h2> <!-- Hidden but semantic heading for SEO -->
+        <div class="products-grid">
+          
+          <!-- Card 1: Ring -->
+          <article class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/ring_classic.jpg" alt="Кольцо из белого золота" class="product-img" loading="lazy">
+            </div>
+            <h3 class="product-title">Кольцо</h3>
+            <p class="product-desc">обрадуйте свою женщину</p>
+          </article>
+
+          <!-- Card 2: Earrings -->
+          <article class="product-card earrings">
+            <div class="product-img-wrapper">
+              <img src="images/earrings.jpg" alt="Серьги-капли с бриллиантами" class="product-img" loading="lazy">
+            </div>
+            <h3 class="product-title">серьги</h3>
+            <p class="product-desc">обрадуйте свою женщину</p>
+          </article>
+
+          <!-- Card 3: Necklace -->
+          <article class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/necklace.jpg" alt="Изящное колье с подвеской" class="product-img" loading="lazy">
+            </div>
+            <h3 class="product-title">Колье</h3>
+            <p class="product-desc">обрадуйте свою женщину</p>
+          </article>
+
+          <!-- Card 4: Ring Multi -->
+          <article class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/ring_multi.jpg" alt="Кольцо с дорожкой бриллиантов" class="product-img" loading="lazy">
+            </div>
+            <h3 class="product-title">Кольцо</h3>
+            <p class="product-desc">обрадуйте свою женщину</p>
+          </article>
+
+          <!-- Card 5: Ring Solitaire -->
+          <article class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/ring_solitaire.jpg" alt="Классическое помолвочное кольцо с бриллиантом" class="product-img" loading="lazy">
+            </div>
+            <h3 class="product-title">Кольцо</h3>
+            <p class="product-desc">обрадуйте свою женщину</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER & CONTACTS SECTION
+       ========================================================================== -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      
+      <!-- Top Grid: Form and Download -->
+      <div class="footer-top-grid">
+        
+        <!-- Newsletter Subscription Card -->
+        <section class="newsletter-card" aria-labelledby="newsletter-heading">
+          <h3 class="newsletter-title" id="newsletter-heading">Подпишитесь на нашу рассылку</h3>
+          <form class="newsletter-form" id="subscribe-form" novalidate>
+            <input type="email" id="email-field" class="newsletter-input" placeholder="Ваша почта" required autocomplete="email" inputmode="email" aria-label="Ваша электронная почта">
+            <button type="submit" class="newsletter-btn" aria-label="Подписаться">
+              <!-- Send Arrow SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 21L23 12L2 3V10L17 12L2 14V21Z" />
+              </svg>
+            </button>
+          </form>
+        </section>
+
+        <!-- Download App Card -->
+        <section class="download-card" aria-labelledby="download-heading">
+          <h3 class="download-title" id="download-heading">Мы есть Везде</h3>
+          <div class="download-actions">
+            <button class="download-btn-outline" id="install-btn">Установить</button>
+            <a href="https://www.apple.com/app-store/" target="_blank" rel="noopener noreferrer" class="app-store-badge" aria-label="Скачать в App Store">
+              <!-- Inline App Store Badge SVG -->
+              <svg viewBox="0 0 135 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="height: 100%; max-width: 100%;">
+                <rect width="135" height="40" rx="8" fill="black"/>
+                <!-- Apple Icon -->
+                <path d="M22.25 15.65C22.27 12.87 24.58 11.96 24.69 11.91C23.38 10.01 21.34 9.74 20.64 9.71C18.96 9.54 17.31 10.71 16.46 10.71C15.61 10.71 14.28 9.73 12.87 9.76C11.02 9.79 9.32 10.84 8.37 12.49C6.42 15.86 7.87 20.81 9.76 23.53C10.68 24.86 11.73 26.34 13.17 26.29C14.56 26.24 15.09 25.4 16.76 25.4C18.42 25.4 18.91 26.29 20.35 26.26C21.84 26.24 22.76 24.91 23.68 23.57C24.74 22.02 25.18 20.52 25.21 20.44C25.14 20.41 22.28 19.32 22.25 15.65Z" fill="white"/>
+                <path d="M19.34 7.23C20.1 6.31 20.6 5.05 20.46 3.79C19.38 3.84 18.06 4.51 17.29 5.41C16.63 6.17 16.06 7.45 16.23 8.68C17.43 8.78 18.66 8.07 19.34 7.23Z" fill="white"/>
+                <!-- Text "Available on the" -->
+                <text x="35" y="15" fill="white" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="6.5" font-weight="500" letter-spacing="0.2">Available on the</text>
+                <!-- Text "App Store" -->
+                <text x="35" y="29" fill="white" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="0.2">App Store</text>
+              </svg>
+            </a>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Bottom Row: Contacts and Socials -->
+      <div class="footer-bottom">
+        
+        <!-- Contact Information -->
+        <address class="contacts-info">
+          <div>
+            <div class="contact-label">Контакты</div>
+            <div>601650, Г.Москва, ул. Вост, д.2</div>
+          </div>
+          <div>
+            <div class="contact-label">&nbsp;</div>
+            <div><a href="tel:+79006043835" class="contact-link">+7(900)6043835</a></div>
+          </div>
+        </address>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <!-- Facebook Link -->
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </a>
+          <!-- Twitter Link -->
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+            </svg>
+          </a>
+          <!-- Instagram Link -->
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       NATIVE MODAL (SUCCESS FEEDBACK)
+       ========================================================================== -->
+  <dialog id="success-modal" class="dialog-modal">
+    <div class="dialog-content">
+      <!-- Success Checkmark SVG -->
+      <svg class="dialog-icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <polyline points="22 4 12 14.01 9 11.01" />
+      </svg>
+      <h3 class="dialog-title" id="modal-title">Готово!</h3>
+      <p class="dialog-text" id="modal-message">Вы успешно подписались на нашу рассылку. Мы будем держать вас в курсе самых свежих новостей и акций.</p>
+      <button class="dialog-close-btn" id="modal-close-btn">Отлично</button>
+    </div>
+  </dialog>
+
+
+</body>
+</html>
